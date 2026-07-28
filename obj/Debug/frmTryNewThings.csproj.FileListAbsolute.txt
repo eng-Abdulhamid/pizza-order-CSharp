@@ -1,0 +1,10 @@
+C:\Users\Abd-Ulhameed\Desktop\My First\frmTryNewThings\bin\Debug\frmTryNewThings.exe.config
+C:\Users\Abd-Ulhameed\Desktop\My First\frmTryNewThings\bin\Debug\frmTryNewThings.exe
+C:\Users\Abd-Ulhameed\Desktop\My First\frmTryNewThings\bin\Debug\frmTryNewThings.pdb
+C:\Users\Abd-Ulhameed\Desktop\My First\frmTryNewThings\obj\Debug\frmTryNewThings.csproj.AssemblyReference.cache
+C:\Users\Abd-Ulhameed\Desktop\My First\frmTryNewThings\obj\Debug\frmTryNewThings.Form1.resources
+C:\Users\Abd-Ulhameed\Desktop\My First\frmTryNewThings\obj\Debug\frmTryNewThings.Properties.Resources.resources
+C:\Users\Abd-Ulhameed\Desktop\My First\frmTryNewThings\obj\Debug\frmTryNewThings.csproj.GenerateResource.cache
+C:\Users\Abd-Ulhameed\Desktop\My First\frmTryNewThings\obj\Debug\frmTryNewThings.csproj.CoreCompileInputs.cache
+C:\Users\Abd-Ulhameed\Desktop\My First\frmTryNewThings\obj\Debug\frmTryNewThings.exe
+C:\Users\Abd-Ulhameed\Desktop\My First\frmTryNewThings\obj\Debug\frmTryNewThings.pdb
